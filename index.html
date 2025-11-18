@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calcassignment.css">
+</head>
+<body>
+    <div class="calculator">
+        <div>
+            <input type="text" disabled id="result">
+        </div>
+
+        <div class="buttons">
+            <button class="sign" onclick="del()">Del</button>
+            <button class="sign" onclick="del()">C</button>
+            <button class="sign" onclick="document.getElementById('result').value+='%'">%</button>
+            <button class="sign" onclick="document.getElementById('result').value+='+'">+</button>
+            <button class="number" onclick="document.getElementById('result').value+=9">9</button>
+            <button class="number" onclick="document.getElementById('result').value+=8">8</button>
+            <button class="number" onclick="document.getElementById('result').value+=7">7</button>
+            <button class="sign" onclick="document.getElementById('result').value+='-'">-</button>
+            <button class="number" onclick="document.getElementById('result').value+=6">6</button>
+            <button class="number" onclick="document.getElementById('result').value+=5">5</button>
+            <button class="number" onclick="document.getElementById('result').value+=4">4</button>
+            <button class="sign" onclick="document.getElementById('result').value+='*'">x</button>
+            <button class="number" onclick="document.getElementById('result').value+=3">3</button>
+            <button class="number" onclick="document.getElementById('result').value+=2">2</button>
+            <button class="number" onclick="document.getElementById('result').value+=1">1</button>
+            <button class="sign" onclick="document.getElementById('result').value+='/'">÷</button>
+        </div>
+
+        <div class="lastrow">
+            <button class="number" onclick="document.getElementById('result').value+=0">0</button>
+            <button class="number" onclick="document.getElementById('result').value+='.'">.</button>
+            <button class="equal" onclick="calc()">=</button>
+        </div>
+    </div>
+
+
+    <script>
+        function calc(){
+            let answer = eval(result.value)
+            console.log(answer)
+
+            result.value = answer
+        }
+
+        function del(){
+            result.value = ""
+        }
+    </script>
+</body>
+</html>
